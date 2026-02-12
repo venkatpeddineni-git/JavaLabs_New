@@ -1,6 +1,6 @@
 package com.codewithvenkat.demo;
 
-import com.codewithvenkat.demo.Service.ZendeskService;
+import com.codewithvenkat.demo.Service.ITicketService;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,7 +12,7 @@ import java.util.Map;
 public class ZendeskTicketTest {
 
     @Autowired
-    private ZendeskService zendeskService;
+    private ITicketService zendeskService;
 
     @Test
     public void testCreateTicketFromJson() throws Exception {
